@@ -175,4 +175,4 @@ chapters/part-NN-<name>/   one folder per part, with an index and its chapters
 
 ## About the author
 
-**Arunkumar Prabhakaran** wrote this book. The concepts here started as the Core Concepts section of the ArchLens interactive system design portal.
+**Arunkumar Prabhakaran** wrote this book. It is a free eBook, shared for knowledge-sharing purposes.
