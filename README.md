@@ -173,6 +173,10 @@ assets/diagrams/           one SVG per chapter
 chapters/part-NN-<name>/   one folder per part, with an index and its chapters
 ```
 
+## License
+
+© 2026 Arunkumar Prabhakaran. This book is licensed under the [Creative Commons Attribution 4.0 International License (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/). You may share and adapt it, including commercially, as long as you give appropriate credit, link to the license and indicate any changes. See [LICENSE](LICENSE) for the full text.
+
 ## About the author
 
 **Arunkumar Prabhakaran** wrote this book. It is a free eBook, shared for knowledge-sharing purposes.
